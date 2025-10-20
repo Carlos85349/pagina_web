@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agencia Turismo - Destinos</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">TurismoUNAH</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link active" href="destinos.html">Destinos</a></li>
+          <li class="nav-item"><a class="nav-link" href="reserva.html">Reservar</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="container my-4">
+    <h1>Nuestros Destinos Turísticos</h1>
+    <p>Explora los mejores lugares de Honduras: playa, montaña y cultura.</p>
+  </header>
+
+  <main class="container">
+    <div class="table-responsive">
+      <table class="table table-bordered table-striped">
+        <thead class="table-primary text-center">
+          <tr>
+            <th>Destino</th>
+            <th>Duración</th>
+            <th>Precio por persona (Lps)</th>
+          </tr>
+        </thead>
+        <tbody class="text-center">
+          <tr id="playa">
+            <td>PLAYAS DE ROATÁN</td>
+            <td>3 días / 2 noches</td>
+            <td>4,500</td>
+          </tr>
+          <tr id="montana">
+            <td>PANACAM LODGE</td>
+            <td>2 días / 1 noche</td>
+            <td>3,200</td>
+          </tr>
+          <tr id="cultura">
+            <td>VALLE DE ÁNGELES</td>
+            <td>1 día</td>
+            <td>1,200</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="text-center my-4">
+      <a href="reserva.html" class="btn btn-primary btn-lg">Reservar ahora</a>
+    </div>
+
+    <section class="mt-4">
+      <h4>Detalles de los paquetes</h4>
+      <div class="p-3 border rounded">
+        <p><strong>PLAYAS DE ROATÁN:</strong> Transporte, hotel y desayuno incluidos. Disfruta del Caribe hondureño.</p>
+        <p><strong>PANACAM LODGE:</strong> Senderismo y naturaleza, ideal para los amantes del ecoturismo.</p>
+        <p><strong>VALLE DE ÁNGELES:</strong> Arte, cultura y tradición en un hermoso pueblo colonial.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="text-center py-4 mt-5 bg-light">
+    <div class="container">
+      <h6>© 2025 TurismoUNAH - Facultad de Sistemas - Carlos Cárcamo</h6>
+    </div>
+  </footer>
+</body>
+</html>
